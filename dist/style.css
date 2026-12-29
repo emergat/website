@@ -8,7 +8,8 @@
 :root { color-scheme: light; background: #faf8f1; color: #242922; font: 100%/1.55 "Iowan Old Style", Georgia, serif; }
 * { box-sizing: border-box; }
 body { margin: auto; max-width: 47rem; padding: 1.4rem clamp(1.2rem,5vw,3rem) 2rem; }
-nav,footer { font: .88rem/1.7 system-ui,sans-serif; }
+nav,footer,.faq-nav { font: .88rem/1.7 system-ui,sans-serif; }
+.faq-nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; justify-content: space-between; }
 nav { display: flex; gap: .9rem; justify-content: end; }
 a { color: #345d49; text-underline-offset: .22em; }
 a:hover { color: #101f17; }
